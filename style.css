@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    background: #101217;
+    color: #e9eef5;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+}
+
+section {
+    border-top: 1px solid #363b46;
+    padding: 1rem 0;
+}
+
+h2 {
+    font-size: 1.2rem;
+}
+
+.renk {
+    font-size: 1.25rem;
+}
+
+.kirmizi { color: #ff7777; }
+.mavi { color: #8bb7ff; }
+.yesil { color: #80dc99; }
+.sari { color: #ffe078; }
+
+.kayan-alan {
+    overflow: hidden;
+    padding: 0.75rem;
+    background: #202632;
+    border-radius: 0.4rem;
+}
+
+.kayan-alan span {
+    display: inline-block;
+    color: #8bb7ff;
+    animation: hareket 2.5s ease-in-out 1;
+}
+
+@keyframes hareket {
+    from { transform: translateX(3rem); }
+    to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kayan-alan span { animation: none; }
+}
