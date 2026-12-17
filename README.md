@@ -1,13 +1,11 @@
-# Web
+# Web Geliştirme Alıştırmaları
 
-HTML ve CSS öğrenmek için hazırladığım temel web geliştirme alıştırması.
+HTML ve CSS öğrenmek için hazırlanan temel biçimlendirme örneği.
 
 ## Çalıştırma
 
-`deneme.html` dosyasını bir tarayıcıda açın. Sunucu veya ek bağımlılık gerekmez.
+[html_bicimlendirme.html](html_bicimlendirme.html) dosyasını tarayıcıda açın. Sunucu veya ek bağımlılık gerekmez.
 
-## Örnekler
-
-- HTML metin biçimlendirme etiketleri
-- CSS ile renkler, temel sayfa düzeni ve animasyon
-- Mobil ekranlara uyum ve azaltılmış hareket tercihi
+- Metin biçimlendirme: kalın, italik, altı çizili ve üstü çizili metin.
+- Renk, yerleşim ve animasyon: [bicim.css](bicim.css).
+- Mobil ekranlar ve azaltılmış hareket tercihi.
